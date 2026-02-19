@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order Confirmation</title>
+</head>
+<body style="margin:0;padding:0;background-color:#f4f4f7;font-family:'Helvetica Neue',Arial,sans-serif;">
+  <table width="100%" cellpadding="0" cellspacing="0" style="background-color:#f4f4f7;padding:40px 20px;">
+    <tr>
+      <td align="center">
+        <table width="600" cellpadding="0" cellspacing="0" style="background-color:#ffffff;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,0.08);">
+          <!-- Header -->
+          <tr>
+            <td style="background:linear-gradient(135deg,#6366f1,#4f46e5);padding:32px 40px;text-align:center;">
+              <h1 style="color:#ffffff;margin:0;font-size:28px;font-weight:700;">{{businessName}}</h1>
+              <p style="color:#c7d2fe;margin:8px 0 0;font-size:14px;">Personalized 3D Printed Mobile Cases</p>
+            </td>
+          </tr>
+
+          <!-- Success Banner -->
+          <tr>
+            <td style="padding:32px 40px 0;">
+              <div style="background-color:#ecfdf5;border:1px solid #a7f3d0;border-radius:8px;padding:16px 20px;text-align:center;">
+                <p style="color:#065f46;margin:0;font-size:18px;font-weight:600;">&#10004; Order Confirmed!</p>
+              </div>
+            </td>
+          </tr>
+
+          <!-- Greeting -->
+          <tr>
+            <td style="padding:24px 40px 0;">
+              <p style="color:#374151;font-size:16px;margin:0;">Hi <strong>{{customerName}}</strong>,</p>
+              <p style="color:#6b7280;font-size:14px;margin:8px 0 0;line-height:1.6;">Thank you for your order! Your personalized mobile case is being prepared with care. Here are your order details:</p>
+            </td>
+          </tr>
+
+          <!-- Order Details -->
+          <tr>
+            <td style="padding:24px 40px;">
+              <table width="100%" cellpadding="0" cellspacing="0" style="background-color:#f9fafb;border-radius:8px;border:1px solid #e5e7eb;">
+                <tr>
+                  <td style="padding:16px 20px;border-bottom:1px solid #e5e7eb;">
+                    <p style="color:#9ca3af;font-size:12px;text-transform:uppercase;margin:0 0 4px;">Order ID</p>
+                    <p style="color:#1f2937;font-size:14px;font-weight:600;margin:0;">{{orderId}}</p>
+                  </td>
+                </tr>
+                <tr>
+                  <td style="padding:16px 20px;border-bottom:1px solid #e5e7eb;">
+                    <p style="color:#9ca3af;font-size:12px;text-transform:uppercase;margin:0 0 4px;">Payment ID</p>
+                    <p style="color:#1f2937;font-size:14px;font-weight:600;margin:0;">{{paymentId}}</p>
+                  </td>
+                </tr>
+                <tr>
+                  <td style="padding:16px 20px;border-bottom:1px solid #e5e7eb;">
+                    <p style="color:#9ca3af;font-size:12px;text-transform:uppercase;margin:0 0 4px;">Product</p>
+                    <p style="color:#1f2937;font-size:14px;font-weight:600;margin:0;">{{productName}}</p>
+                  </td>
+                </tr>
+                <tr>
+                  <td style="padding:16px 20px;border-bottom:1px solid #e5e7eb;">
+                    <p style="color:#9ca3af;font-size:12px;text-transform:uppercase;margin:0 0 4px;">Phone Model</p>
+                    <p style="color:#1f2937;font-size:14px;font-weight:600;margin:0;">{{brand}} {{model}}</p>
+                  </td>
+                </tr>
+                <tr>
+                  <td style="padding:16px 20px;border-bottom:1px solid #e5e7eb;">
+                    <p style="color:#9ca3af;font-size:12px;text-transform:uppercase;margin:0 0 4px;">Name on Case</p>
+                    <p style="color:#6366f1;font-size:16px;font-weight:700;margin:0;">{{personalization}}</p>
+                  </td>
+                </tr>
+                <tr>
+                  <td style="padding:16px 20px;">
+                    <p style="color:#9ca3af;font-size:12px;text-transform:uppercase;margin:0 0 4px;">Amount Paid</p>
+                    <p style="color:#059669;font-size:20px;font-weight:700;margin:0;">{{amount}}</p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Delivery Info -->
+          <tr>
+            <td style="padding:0 40px 24px;">
+              <table width="100%" cellpadding="0" cellspacing="0" style="background-color:#eff6ff;border-radius:8px;border:1px solid #bfdbfe;">
+                <tr>
+                  <td style="padding:16px 20px;">
+                    <p style="color:#1e40af;font-size:14px;font-weight:600;margin:0 0 8px;">Delivery Address</p>
+                    <p style="color:#374151;font-size:14px;margin:0;line-height:1.5;">{{address}}<br />Pincode: {{pincode}}<br />Mobile: {{mobile}}</p>
+                    <p style="color:#6b7280;font-size:13px;margin:12px 0 0;font-style:italic;">Estimated delivery: 5-7 business days</p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- CTA -->
+          <tr>
+            <td style="padding:0 40px 32px;text-align:center;">
+              <p style="color:#6b7280;font-size:14px;margin:0 0 16px;">Have a question about your order?</p>
+              <a href="{{whatsappLink}}" style="display:inline-block;background-color:#25d366;color:#ffffff;text-decoration:none;padding:12px 28px;border-radius:8px;font-size:14px;font-weight:600;">Chat with us on WhatsApp</a>
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td style="background-color:#f9fafb;padding:24px 40px;border-top:1px solid #e5e7eb;text-align:center;">
+              <p style="color:#9ca3af;font-size:12px;margin:0;">{{businessName}} | HSR Layout, Bangalore</p>
+              <p style="color:#9ca3af;font-size:12px;margin:4px 0 0;">{{businessPhone}} | {{businessWebsite}}</p>
+              <p style="color:#d1d5db;font-size:11px;margin:12px 0 0;">Order placed on {{timestamp}}</p>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

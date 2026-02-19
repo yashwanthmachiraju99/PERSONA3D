@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /payment-success
+Disallow: /payment-failure
+
+Sitemap: https://persona3d.in/sitemap.xml
